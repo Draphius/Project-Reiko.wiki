@@ -1,0 +1,1 @@
+Reiko is a young college student who has recently moved to a fictional city in Japan to study. Upon arrival, she hears news of people breaking out into random killing sprees before dying of sudden heart attacks. One day as she walks to school, she hears screaming and sees someone on a stabbing spree. 
